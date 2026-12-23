@@ -79,4 +79,4 @@ O notebook está estruturado em **4 Tarefas principais**:
 
 Desenvolvido por **Antonio João da Silva Neto**  
 Estudante de Engenharia da Computação — IFPB  
-[LinkedIn](https://www.linkedin.com/in/antonio-neto0/) | [GitHub](hhttps://github.com/antonio-neto0)
+[LinkedIn](https://www.linkedin.com/in/antonio-neto0/) | [GitHub](https://github.com/antonio-neto0)
